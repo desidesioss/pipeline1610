@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  myapp:
+    image: "${DOCKER_USERNAME}/myapp:v${VERSION}"
+    build:
+      context: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=prod
